@@ -10,7 +10,7 @@
   }
  ],
  "estimacion": {
-  "mes": "2027-01",
+  "mes": null,
   "rige": null,
   "aprobado": false,
   "super": 697,
@@ -18,10 +18,9 @@
   "diesel": 705,
   "fuentes": [
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3A3eHZyVV9MUTg5YnlWRmpBQjROX1huSkM3ZGNmcU9TTktRX0FENTZjNktfLU8yNUFmLW5NY2VhNlgzako5RmpFZS1qaFgyck9VMThWSHhhVEY2dm0wR0Q4Ul9wenZ1VF82dm1FQ0NCMnpSTnY4WWk0X0gzVkd2LUZhV0VYZUVIekhjRWpJQkc2SXVmRHdJUkFWTzhhR1lsaVZ1MXFfa1FCaVFPOWZz?oc=5",
-   "https://www.diarioextra.com/noticia/recope-preve-una-rebaja-en-casi-todos-los-combustibles-para-enero/",
-   "https://www.lateja.cr/nacional/se-viene-un-tremendo-cambio-para-la-gasolina-super/6FAY6M37O5D2VF46Y2BEKRNIZI/story/",
-   "https://www.monumental.co.cr/2026/12/11/diesel-bajaria-%e2%82%a193-en-enero-gasolina-super-tendria-caida-de-%e2%82%a180/"
+   "https://www.larepublica.net/cual-es-el-pronostico-para-el-precio-de-la-gasolina-en-2027/",
+   "https://www.lateja.cr/nacional/se-viene-un-tremendo-cambio-para-la-gasolina-super/6FAY6M37O5D2VF46Y2BEKRNIZI/story/"
   ],
-  "revisado": "2026-12-20"
+  "revisado": "2026-12-21"
  }
 }
